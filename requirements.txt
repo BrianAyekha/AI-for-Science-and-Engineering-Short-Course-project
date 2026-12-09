@@ -1,6 +1,5 @@
-streamlit
-pandas
 numpy
-joblib
+pandas
 scikit-learn
+joblib
 ucimlrepo
